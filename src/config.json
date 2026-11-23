@@ -118,6 +118,12 @@
   "//": "1,041 -> 218 at max_ss (nom_ss 156, min_ss 113, max_tt 12, every other corner 0);",
   "//": "capacitance 0; 24/24 on the hardened netlist. Setup margin fell from +12.556 ns.",
   "MAX_FANOUT_CONSTRAINT": 4,
+  "//": "v3.17 (2026-11-18, rung m30wire): wires longer than 150 um buffered before and after global routing",
+  "//": "(DESIGN_REPAIR_MAX_WIRE_LENGTH, GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH, 0 = off before): slew 59 -> 12, slow corners",
+  "//": "only; DRC, LVS, antenna 0; setup +8.20 ns, hold +0.095 ns; 61.3%; 24/24 on the hardened netlist. Tried and",
+  "//": "not adopted the same day: post-route design repair (59, no change), output-port buffers (93, worse).",
+  "DESIGN_REPAIR_MAX_WIRE_LENGTH": 150,
+  "GRT_DESIGN_REPAIR_MAX_WIRE_LENGTH": 150,
 
   "//": "Antenna repair. Session 139 set RUN_ANTENNA_REPAIR and GRT_REPAIR_ANTENNAS,",
   "//": "but checked against LibreLane 3.0.14 the second is a deprecated alias of the",
